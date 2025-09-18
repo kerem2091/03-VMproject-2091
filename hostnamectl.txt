@@ -1,0 +1,3 @@
+Static hostname: lab-ubuntu
+Chassis: vm
+Operating System: Ubuntu (placeholder)
